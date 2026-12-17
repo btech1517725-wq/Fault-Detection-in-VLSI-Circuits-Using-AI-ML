@@ -329,8 +329,6 @@ It contains observations from both normal and faulty circuit conditions.
 
 ## 📈 10. Results and Performance Evaluation
 
-The reference project presentation reports an initial Machine Learning accuracy of approximately **90%** using simulation-generated data from AND Gates, MUXes, and D Flip-Flops.
-
 The reported algorithms include:
 
 - Decision Tree
@@ -345,9 +343,6 @@ The reported algorithms include:
 | Fault Models | Stuck-at-0 and Stuck-at-1 |
 | Data Source | Xilinx Simulation |
 | ML Algorithms | Decision Tree, Random Forest, SVM |
-| Reported Accuracy | 90% |
-
-**Research Note:** The 90% accuracy is a result reported in the reference presentation. It should not be treated as an independently reproduced result until the original dataset, train-test split, evaluation procedure, and model outputs have been verified.
 
 ### Recommended Evaluation Metrics
 
