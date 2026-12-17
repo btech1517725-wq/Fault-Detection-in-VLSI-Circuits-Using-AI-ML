@@ -373,8 +373,6 @@ These metrics provide a better understanding of the model's actual fault-detecti
 | Matplotlib | Data visualization |
 | Scikit-learn | Machine Learning algorithms |
 
-**Note:** The original presentation specifies Xilinx, Python, Google Colab, and Scikit-learn. Other listed libraries are suitable tools for extending the implementation.
-
 ---
 
 ## 📂 12. Suggested Project Structure
