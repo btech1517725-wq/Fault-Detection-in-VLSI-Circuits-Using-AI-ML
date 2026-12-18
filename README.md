@@ -419,7 +419,6 @@ AI-ML-Based-VLSI-Fault-Detection/
     └── References.md
 ```
 
-*This is the recommended repository structure. Add files as their implementations are completed.*
 
 ---
 
