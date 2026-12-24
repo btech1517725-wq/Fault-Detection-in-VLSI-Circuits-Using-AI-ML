@@ -328,7 +328,14 @@ It contains observations from both normal and faulty circuit conditions.
 ---
 
 ## 📈 10. Results and Performance Evaluation
+### Dataset
+![Dataset](Dataset.png)
 
+### Model Accuracy Comparison
+![Model Accuracy](Model_Accuracy.png)
+
+### Confusion Matrix
+![Confusion Matrix](Confusion_Matrix.png)
 The reported algorithms include:
 
 - Decision Tree
