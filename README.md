@@ -260,7 +260,22 @@ Its output follows the input data at the active clock edge.
 Fault injection is used to examine how stuck-at conditions affect its expected operation.
 
 ---
+### 7.4 Simulation Waveforms
 
+#### AND Gate
+| Fault-Free | Stuck-at-0 | Stuck-at-1 |
+|---|---|---|
+| ![AND Fault Free](AND_Fault_Free.png) | ![AND Stuck At 0](AND_Stuck_At_0.png) | ![AND Stuck At 1](AND_Stuck_At_1.png) |
+
+#### 4:1 Multiplexer
+| Fault-Free | Stuck-at-0 | Stuck-at-1 |
+|---|---|---|
+| ![MUX Fault Free](MUX_Fault_Free.png) | ![MUX Stuck At 0](MUX_Stuck_At_0.png) | ![MUX Stuck At 1](MUX_Stuck_At_1.png) |
+
+#### D Flip-Flop
+| Fault-Free | Stuck-at-0 | Stuck-at-1 |
+|---|---|---|
+| ![DFF Fault Free](DFF_Fault_Free.png) | ![DFF Stuck At 0](DFF_Stuck_At_0.png) | ![DFF Stuck At 1](DFF_Stuck_At_1.png) |
 ## 🧠 8. Machine Learning Algorithms
 
 The project explores three supervised Machine Learning algorithms.
