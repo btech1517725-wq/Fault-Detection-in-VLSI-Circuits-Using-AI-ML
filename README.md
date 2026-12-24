@@ -375,48 +375,21 @@ These metrics provide a better understanding of the model's actual fault-detecti
 
 ---
 
-## 📂 12. Suggested Project Structure
+##  📂 12. Repository Structure
 
 ```text
-AI-ML-Based-VLSI-Fault-Detection/
-│
-├── README.md
-│
-├── RTL_Design/
-│   ├── and_gate.v
-│   ├── mux_4to1.v
-│   └── d_flip_flop.v
-│
-├── Testbenches/
-│   ├── tb_and_gate.v
-│   ├── tb_mux_4to1.v
-│   └── tb_d_flip_flop.v
-│
-├── Fault_Injection/
-│   ├── stuck_at_0/
-│   └── stuck_at_1/
-│
-├── Simulation_Results/
-│   ├── Waveforms/
-│   └── Simulation_Reports/
-│
-├── Dataset/
-│   └── vlsi_fault_dataset.csv
-│
-├── Machine_Learning/
-│   ├── data_preprocessing.py
-│   ├── decision_tree.py
-│   ├── random_forest.py
-│   ├── svm.py
-│   └── model_evaluation.py
-│
-├── Results/
-│   ├── confusion_matrix/
-│   └── performance_comparison/
-│
-└── Documentation/
-    ├── Methodology.md
-    └── References.md
+
+
+Fault-Detection-in-VLSI-Circuits-Using-AI-ML/
+├── and_gate.v / and_gate_stuck_at_0.v / and_gate_stuck_at_1.v / and_gate_tb.v
+├── mux_4to1.v / mux_4to1_stuck_at_0.v / mux_4to1_stuck_at_1.v / mux_4to1_tb.v
+├── d_flip_flop.v / d_flip_flop_stuck_at_0.v / d_flip_flop_stuck_at_1.v / d_flip_flop_tb.v
+├── data_preprocessing.py
+├── model_training.py
+├── requirements.txt
+├── AND_*.png / MUX_*.png / DFF_*.png      # Fault-free and faulty waveforms
+├── Dataset.png / Model_Accuracy.png / Confusion_Matrix.png
+└── README.md
 ```
 
 
