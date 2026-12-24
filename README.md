@@ -435,13 +435,13 @@ AI-ML-Based-VLSI-Fault-Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/btech1517725-wq/Fault-Detection-in-VLSI-Circuits-Using-AI-ML.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd AI-ML-Based-VLSI-Fault-Detection
+cd Fault-Detection-in-VLSI-Circuits-Using-AI-ML
 ```
 
 ### Step 3: Install Python Libraries
